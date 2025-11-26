@@ -1,0 +1,6 @@
+ProductID,ProductName,Category,Price
+P101,Shampoo,category1,120
+P102,Soap,category2,45
+P103,Notebook,category3,60
+P104,Pen,category4,20
+P105,Bread,category5,40

@@ -1,0 +1,20 @@
+Product: maggie
+Quantity: 20
+CP: 13
+SP: 15
+
+Product: biscuits
+Quantity: 30
+CP: 22
+SP: 25
+
+Product: masala
+Quantity: 10
+CP: 45
+SP: 50
+
+Product: ketchup
+Quantity: 5
+CP: 90
+SP: 100
+

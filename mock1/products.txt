@@ -1,0 +1,6 @@
+ProductID,ProductName,Category,Price
+P101,Shampoo,Personal Care,120
+P102,Soap,Personal Care,45
+P103,Notebook,Stationery,60
+P104,Pen,Stationery,20
+P105,Bread,Groceries,40
